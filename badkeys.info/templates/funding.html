@@ -1,0 +1,33 @@
+{% set title = "Funding" -%}
+{% extends "_base.inc" -%}
+{% block content -%}
+<h2>Funding / Sponsoring</h2>
+
+<p>badkeys is currently operated as a private project by Hanno Böck without any external funding.</p>
+
+<p>While keeping the web page and software available requires few resources, this limits the effort put into
+improvements of the software, better coverage of known-compromised keys, and regular scans of public key collections.</p>
+
+<p>In the past, badkeys has been used to scan WebPKI certificates from Certificate Transparency logs, as well as public
+keys used in DNSSEC, DKIM,
+OpenID Connect, and elsewhere. In almost all cases, badkeys discovered vulnerable keys in real-world deployments.
+Currently, no such scans are performed on a regular basis.</p>
+
+<p>If you think regular scans of public keys for known vulnerabilities would be a valuable service, you may consider
+supporting or sponsoring badkeys. This could either mean sponsoring a specific activity, e.g., a feature or regular
+scans of specific public key ecosystems or generic sponsoring of the project.</p>
+
+<p>Sponsoring can also be tied to consulting (cryptography or, more broadly, IT security).</p>
+
+<p>If any of this sounds interesting to you, you can <a href="https://hboeck.de/en/contact.html">find my contact details here</a>.</p>
+
+<h3>Previous funding</h3>
+
+<p>The development of badkeys initially received funding in 2022 by Industriens Fond through the CIDI project
+(Cybersecure IoT in Danish Industry) and the
+<a href="https://cisat.dk/">Center for Information Security and Trust (CISAT)</a>
+at the IT University of Copenhagen, Denmark.</p>
+
+<p>In 2025/2026,
+<a href="https://nlnet.nl/project/badkeys">badkeys was supported by NLnet's NGI0 Core Fund</a>.</p>
+{% endblock %}
