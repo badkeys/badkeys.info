@@ -17,5 +17,5 @@ separate repository](https://github.com/badkeys/bkweb).
   / CC0, optimized with svgcleaner.
 * [GitHub Icon](https://github.com/primer/octicons/blob/main/icons/mark-github-24.svg)
   (manually inverted).
-* [Mastodon Icon](https://joinmastodon.org/logos/logo-white.svg)([via](
-  https://joinmastodon.org/branding))
+* [Mastodon Icon](https://joinmastodon.org/logos/logo-white.svg) ([via](
+  https://joinmastodon.org/branding)), optimized with svgcleaner.
