@@ -7,7 +7,7 @@ Build with jinja-based templates and the [tiji](https://github.com/hannob/tiji) 
 The dynamic parts, primarily the backend of the key checking form, are [maintained in a
 separate repository](https://github.com/badkeys/bkweb).
 
-# Sources of layout elements
+## Sources of layout elements
 
 * Layout with [AvecCSS](https://avec.baldr.net/) (not included in this repository).
 * [Key icon](https://www.svgrepo.com/svg/79054/key) and icons used in results
@@ -19,3 +19,7 @@ separate repository](https://github.com/badkeys/bkweb).
   (manually inverted).
 * [Mastodon Icon](https://joinmastodon.org/logos/logo-white.svg) ([via](
   https://joinmastodon.org/branding)), optimized with svgcleaner.
+
+## about
+
+[badkeys web page](https://badkeys.info) is a project by [Hanno Böck](https://hboeck.de).
