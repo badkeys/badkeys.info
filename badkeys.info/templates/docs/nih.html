@@ -1,0 +1,28 @@
+{% set title = "Not Invented Here (NIH) Elliptic Curves" -%}
+{% extends "_base.inc" -%}
+{% block content -%}
+<h2>Not Invented Here (NIH) Elliptic Curves</h2>
+
+<p>Some national government organizations have a tendency to specify
+cryptographic algorithms that are largely unused outside of their country.
+These are usually not specified for technical reasons, but simply because
+they want to have "their own" curves originating in their country.</p>
+
+<p>Cryptography should be chosen based on technical merits, not due to
+national pride or NIH syndrome (not invented here). While not necessarily
+insecure, such algorithms add needless complexity to cryptographic
+implementations and are generally less tested than other cryptographic
+constructs. They should be avoided.</p>
+
+<p>Examples in elliptic curve cryptography include Brainpool curves
+(BSI, Germany), FRP256v1 (ANSSI, France), and SM2 (China).</p>
+
+<p>badkeys currently issues a warning about Brainpool curves if no
+other, more severe warning applies.
+The same warning would apply to other "national" curves, but the
+Brainpool curves are currently the only ones that badkeys can parse
+and detect.
+(Other obscure national curves are not supported by the underlying
+Python cryptography library.)</p>
+
+{% endblock %}
