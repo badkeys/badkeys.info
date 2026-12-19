@@ -1,0 +1,38 @@
+{% set title = "Small Elliptic Curves (below 256 bit)" -%}
+{% extends "_base.inc" -%}
+{% block content -%}
+<h2>Small Elliptic Curves (below 256 bit)</h2>
+
+<p>In late 2026, the NSA and various large IT companies issued warnings
+indicating a potentially practical attack on elliptic curve cryptography
+with the NIST P256 curve (secp256r1).</p>
+
+<p>While no details have been shared and much remains uncertain about the
+exact nature of this finding, cryptographers have widely taken it seriously.</p>
+
+<p>None of the statements contains any specific claims about the security of
+elliptic curves other than P256. However, it appears likely that such an attack
+would affect other curves with the same or a lower security level as well.</p>
+
+<p>badkeys currently implements a warning for all supported curves
+with 256 bit or less. In the command-line tool, those warnings are enabled with
+the <em>-w</em>/<em>--warnings</em> parameter. The web-based check automatically
+enables these and other warnings.</p>
+
+<p>This is an emerging situation with limited public information. If additional
+information becomes available, badkeys will try to reflect that and warnings
+may be adjusted.</p>
+
+<p>If possible, it is suggested to move to post-quantum algorithms like ML-DSA.
+In cases where that is not yet feasible, switching to larger elliptic curves
+like P384 or to sufficiently large RSA keys (2048 bits or more) is advisable.</p>
+
+<p>Links:</p>
+
+<ul>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities (2026-12-02)</a></li>
+<li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Google: Keeping HTTPS Connections Safe in Chrome (2026-12-03)</a></li>
+<li><a href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/">Mozilla: Accelerating our post-quantum transition (2026-12-03)</a></li>
+</ul>
+
+{% endblock %}
