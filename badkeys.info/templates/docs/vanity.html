@@ -7,7 +7,7 @@
 user-controllable bytes. This can be used to create keys with some control over their base64 PEM encoding,
 and has been used to include ASCII art. Such keys are also known as "Vanity" RSA keys.</p>
 
-<p>badkeys contains a check for suspicious RSA ratios of 0 and 1 bytes. If such a pattern only exists in the upper half
+<p>badkeys contains a check for suspicious RSA ratios of 0 and 1 bits. If such a pattern only exists in the upper half
 of the modulus, this is a strong indication of a Vanity RSA key. Note, however, that this detection is not entirely
 reliable.</p>
 

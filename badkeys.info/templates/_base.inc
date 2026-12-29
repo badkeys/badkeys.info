@@ -20,7 +20,7 @@
 {% if top is not defined -%}
 {% if description is defined -%}
 <meta name="description" content="{{description}}">
-<meta property="og:description" content="Checking cryptographic public keys for known vulnerabilities.">
+<meta property="og:description" content="{{description}}">
 {% endif -%}
 <meta property="og:title" content="{{title}}">
 <meta property="og:url" content="{{url}}">

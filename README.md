@@ -2,7 +2,7 @@
 
 Static parts of the badkeys web page
 
-Build with jinja-based templates and the [tiji](https://github.com/hannob/tiji) script.
+Build with Jinja-based templates and the [tiji](https://github.com/hannob/tiji) script.
 
 The dynamic parts, primarily the backend of the key checking form, are [maintained in a
 separate repository](https://github.com/badkeys/bkweb).
