@@ -12,3 +12,4 @@ header always set Cross-Origin-Resource-Policy same-origin
     Header set Cache-Control "max-age=31536000"
 </filesMatch>
 
+Redirect permanent /passport/ https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html
